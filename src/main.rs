@@ -1,7 +1,11 @@
 fn main() {
-    let mut age: i32 = 28;
-    age =20;
-    let mut age2 =age;
-    age2 =11;
-    println!("Hello, world! {age2} {age}");
+    let tt =25;
+
+    let mut age: &str = match tt {
+        0..=12 =>"ee",
+        13..=17 => "ee2",
+        19..25 => "ee2d",
+        _ =>"ee"
+    };
+    println!("Hello, world {age}");
 }
