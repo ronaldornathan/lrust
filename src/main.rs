@@ -1,5 +1,7 @@
 fn main() {
     let mut age: i32 = 28;
     age =20;
-    println!("Hello, world! {age}");
+    let mut age2 =age;
+    age2 =11;
+    println!("Hello, world! {age2} {age}");
 }
