@@ -1,11 +1,19 @@
-fn main() {
-    let tt =25;
+use std::io;
 
-    let mut age: &str = match tt {
-        0..=12 =>"ee",
-        13..=17 => "ee2",
-        19..25 => "ee2d",
-        _ =>"ee"
+fn main() {
+   let password = loop {
+        println!("password");
+        let mut ss: String = String::new();
+        io::stdin().read_line(&mut ss).expect("Mauvais password");
+
+        if ss.trim() == "111" {
+            "Success";
+            break ss.trim().to_string();
+        }
+        {
+            println!("error");
+        }
     };
-    println!("Hello, world {age}");
+
+    println!("le mot de passe était {password}")
 }
